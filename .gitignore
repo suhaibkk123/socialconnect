@@ -1,0 +1,28 @@
+# Standard Android/JVM Ignores
+*.iml
+.gradle
+/local.properties
+/.idea/caches
+/.idea/libraries
+/.idea/modules.xml
+/.idea/workspace.xml
+/.idea/navEditor.xml
+/.idea/assetWizardSettings.xml
+.idea/
+.DS_Store
+/build
+/app/build
+captures/
+.externalNativeBuild
+.cxx
+/google-services.json
+
+# Memory Dumps
+*.hprof
+
+# Log files
+*.log
+
+# Built APKs/Bundles
+*.apk
+*.aab
